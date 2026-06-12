@@ -1,0 +1,38 @@
+{
+  "name": "codelx",
+  "version": "0.1.0",
+  "description": "Frontend-focused IDE Agent — develop features, fix bugs, tune UI and optimize performance with an AI pair that controls your browser.",
+  "main": "out/main/index.js",
+  "author": "coderluoxin",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "dist": "electron-vite build && electron-builder --win"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "fast-glob": "^3.3.2",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "@types/diff": "^5.2.1",
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "diff": "^5.2.0",
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^2.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "remark-gfm": "^4.0.0",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8"
+  }
+}

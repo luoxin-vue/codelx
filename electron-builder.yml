@@ -1,0 +1,43 @@
+appId: com.codelx.desktop
+productName: Codelx
+copyright: Copyright © 2026 coderluoxin
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - out/**/*
+  - '!**/*.map'
+
+asar: true
+npmRebuild: false
+
+# Reuse the already-installed Electron runtime instead of re-downloading
+# the dist zip (which is flaky behind the npmmirror CDN).
+electronDist: node_modules/electron/dist
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: ${productName}-Setup-${version}.${ext}
+  icon: build/icon.ico
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  shortcutName: Codelx
+
+mac:
+  target:
+    - dmg
+  category: public.app-category.developer-tools
+
+linux:
+  target:
+    - AppImage
+  category: Development
